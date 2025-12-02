@@ -28,7 +28,7 @@
 
         <!-- 2. Верхняя панель с логотипом и общим заголовком -->
         <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center">
-            <Image Source="Recources/logo.png" 
+            <Image Source="Resources/logo.png" 
                    Width="144" Height="113" 
                    Margin="10,0,0,0"/>
             <TextBlock Text="Приложение Академии WorldSkills" 
