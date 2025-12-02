@@ -1,0 +1,61 @@
+﻿<Page x:Class="Agency2.PageAdmin.PageMenuAdmin"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Agency2.PageAdmin"
+      mc:Ignorable="d" 
+      d:DesignHeight="350" d:DesignWidth="800"
+      Title="Меню администратора">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="250">
+
+            <!-- Заголовок -->
+            <TextBlock Text="Меню администратора" 
+                       Style="{StaticResource Title}"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <!-- Кнопки меню -->
+            <Button x:Name="btnAddStudent" 
+                    Content="Добавить студента" 
+                    Style="{StaticResource LoginButtonStyle}"
+                    Height="35" Margin="0,0,0,10"
+                    Click="btnAddStudent_Click"/>
+
+            <Button x:Name="btnAddGrade" 
+                    Content="Добавить оценку" 
+                    Style="{StaticResource LoginButtonStyle}"
+                    Height="35" Margin="0,0,0,10"
+                    Click="btnAddGrade_Click"/>
+
+            <Button x:Name="btnStudentList" 
+                    Content="Список студентов" 
+                    Style="{StaticResource LoginButtonStyle}"
+                    Height="35" Margin="0,0,0,10"
+                    Click="btnStudentList_Click"/>
+
+            <Button x:Name="btnEditGrade" 
+                    Content="Редактирование оценки" 
+                    Style="{StaticResource LoginButtonStyle}"
+                    Height="35" Margin="0,0,0,10"
+                    Click="btnEditGrade_Click"/>
+
+            <Button x:Name="btnDeleteStudent" 
+                    Content="Удалить студента" 
+                    Style="{StaticResource LoginButtonStyle}"
+                    Height="35" Margin="0,0,0,20"
+                    Click="btnDeleteStudent_Click"/>
+
+            <!-- Кнопка выхода -->
+            <Button x:Name="btnLogout" 
+                    Content="Выйти" 
+                    Style="{StaticResource RegisterButtonStyle}"
+                    Width="100" Height="30"
+                    HorizontalAlignment="Center"
+                    Click="btnLogout_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Page>

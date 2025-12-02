@@ -1,0 +1,43 @@
+﻿<Window x:Class="Agency2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Agency2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Строка 0: Название текущей страницы -->
+            <RowDefinition Height="100*"/>
+            <!-- Строка 1: Логотип и заголовок -->
+            <RowDefinition Height="350*"/>
+            <!-- Строка 2: Контент -->
+        </Grid.RowDefinitions>
+
+        <!-- 1. Название текущей страницы -->
+        <TextBlock Grid.Row="0" 
+                   Text="{Binding ElementName=FrmMain, Path=Content.Title}"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   FontSize="14"
+                   FontWeight="Bold"
+                   Margin="0,10,0,5"
+                   Foreground="#2196F3"/>
+
+        <!-- 2. Верхняя панель с логотипом и общим заголовком -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center">
+            <Image Source="Recources/logo.png" 
+                   Width="144" Height="113" 
+                   Margin="10,0,0,0"/>
+            <TextBlock Text="Приложение Академии WorldSkills" 
+                       Style="{StaticResource Title}"/>
+        </StackPanel>
+
+        <!-- 3. Frame для навигации по страницам -->
+        <Frame Grid.Row="2" 
+               x:Name="FrmMain" 
+               NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
